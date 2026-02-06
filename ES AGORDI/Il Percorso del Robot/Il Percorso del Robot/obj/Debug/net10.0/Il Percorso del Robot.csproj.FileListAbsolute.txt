@@ -1,0 +1,14 @@
+C:\Users\andre\OneDrive\Desktop\ES AGORDI\Il Percorso del Robot\Il Percorso del Robot\bin\Debug\net10.0\Il Percorso del Robot.exe
+C:\Users\andre\OneDrive\Desktop\ES AGORDI\Il Percorso del Robot\Il Percorso del Robot\bin\Debug\net10.0\Il Percorso del Robot.deps.json
+C:\Users\andre\OneDrive\Desktop\ES AGORDI\Il Percorso del Robot\Il Percorso del Robot\bin\Debug\net10.0\Il Percorso del Robot.runtimeconfig.json
+C:\Users\andre\OneDrive\Desktop\ES AGORDI\Il Percorso del Robot\Il Percorso del Robot\bin\Debug\net10.0\Il Percorso del Robot.dll
+C:\Users\andre\OneDrive\Desktop\ES AGORDI\Il Percorso del Robot\Il Percorso del Robot\bin\Debug\net10.0\Il Percorso del Robot.pdb
+C:\Users\andre\OneDrive\Desktop\ES AGORDI\Il Percorso del Robot\Il Percorso del Robot\obj\Debug\net10.0\Il Percorso del Robot.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andre\OneDrive\Desktop\ES AGORDI\Il Percorso del Robot\Il Percorso del Robot\obj\Debug\net10.0\Il Percorso del Robot.AssemblyInfoInputs.cache
+C:\Users\andre\OneDrive\Desktop\ES AGORDI\Il Percorso del Robot\Il Percorso del Robot\obj\Debug\net10.0\Il Percorso del Robot.AssemblyInfo.cs
+C:\Users\andre\OneDrive\Desktop\ES AGORDI\Il Percorso del Robot\Il Percorso del Robot\obj\Debug\net10.0\Il Percorso del Robot.csproj.CoreCompileInputs.cache
+C:\Users\andre\OneDrive\Desktop\ES AGORDI\Il Percorso del Robot\Il Percorso del Robot\obj\Debug\net10.0\Il Percorso del Robot.dll
+C:\Users\andre\OneDrive\Desktop\ES AGORDI\Il Percorso del Robot\Il Percorso del Robot\obj\Debug\net10.0\refint\Il Percorso del Robot.dll
+C:\Users\andre\OneDrive\Desktop\ES AGORDI\Il Percorso del Robot\Il Percorso del Robot\obj\Debug\net10.0\Il Percorso del Robot.pdb
+C:\Users\andre\OneDrive\Desktop\ES AGORDI\Il Percorso del Robot\Il Percorso del Robot\obj\Debug\net10.0\Il Percorso del Robot.genruntimeconfig.cache
+C:\Users\andre\OneDrive\Desktop\ES AGORDI\Il Percorso del Robot\Il Percorso del Robot\obj\Debug\net10.0\ref\Il Percorso del Robot.dll

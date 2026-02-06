@@ -1,0 +1,14 @@
+C:\Users\andre\OneDrive\Desktop\ES AGORDI\Codice Segreto degli Agenti\Codice Segreto degli Agenti\bin\Debug\net10.0\Codice Segreto degli Agenti.exe
+C:\Users\andre\OneDrive\Desktop\ES AGORDI\Codice Segreto degli Agenti\Codice Segreto degli Agenti\bin\Debug\net10.0\Codice Segreto degli Agenti.deps.json
+C:\Users\andre\OneDrive\Desktop\ES AGORDI\Codice Segreto degli Agenti\Codice Segreto degli Agenti\bin\Debug\net10.0\Codice Segreto degli Agenti.runtimeconfig.json
+C:\Users\andre\OneDrive\Desktop\ES AGORDI\Codice Segreto degli Agenti\Codice Segreto degli Agenti\bin\Debug\net10.0\Codice Segreto degli Agenti.dll
+C:\Users\andre\OneDrive\Desktop\ES AGORDI\Codice Segreto degli Agenti\Codice Segreto degli Agenti\bin\Debug\net10.0\Codice Segreto degli Agenti.pdb
+C:\Users\andre\OneDrive\Desktop\ES AGORDI\Codice Segreto degli Agenti\Codice Segreto degli Agenti\obj\Debug\net10.0\Codice Segreto degli Agenti.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andre\OneDrive\Desktop\ES AGORDI\Codice Segreto degli Agenti\Codice Segreto degli Agenti\obj\Debug\net10.0\Codice Segreto degli Agenti.AssemblyInfoInputs.cache
+C:\Users\andre\OneDrive\Desktop\ES AGORDI\Codice Segreto degli Agenti\Codice Segreto degli Agenti\obj\Debug\net10.0\Codice Segreto degli Agenti.AssemblyInfo.cs
+C:\Users\andre\OneDrive\Desktop\ES AGORDI\Codice Segreto degli Agenti\Codice Segreto degli Agenti\obj\Debug\net10.0\Codice Segreto degli Agenti.csproj.CoreCompileInputs.cache
+C:\Users\andre\OneDrive\Desktop\ES AGORDI\Codice Segreto degli Agenti\Codice Segreto degli Agenti\obj\Debug\net10.0\Codice Segreto degli Agenti.dll
+C:\Users\andre\OneDrive\Desktop\ES AGORDI\Codice Segreto degli Agenti\Codice Segreto degli Agenti\obj\Debug\net10.0\refint\Codice Segreto degli Agenti.dll
+C:\Users\andre\OneDrive\Desktop\ES AGORDI\Codice Segreto degli Agenti\Codice Segreto degli Agenti\obj\Debug\net10.0\Codice Segreto degli Agenti.pdb
+C:\Users\andre\OneDrive\Desktop\ES AGORDI\Codice Segreto degli Agenti\Codice Segreto degli Agenti\obj\Debug\net10.0\Codice Segreto degli Agenti.genruntimeconfig.cache
+C:\Users\andre\OneDrive\Desktop\ES AGORDI\Codice Segreto degli Agenti\Codice Segreto degli Agenti\obj\Debug\net10.0\ref\Codice Segreto degli Agenti.dll
